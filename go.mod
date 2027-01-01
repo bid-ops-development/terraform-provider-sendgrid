@@ -1,6 +1,7 @@
 module github.com/bid-ops-development/terraform-provider-sendgrid
 
-go 1.22.0
+go 1.22.7
+
 toolchain go1.23.5
 
 require (
@@ -9,7 +10,7 @@ require (
 	github.com/hashicorp/terraform-plugin-log v0.9.0
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.36.1
 	github.com/sendgrid/rest v2.6.9+incompatible
-	github.com/sendgrid/sendgrid-go v3.16.0+incompatible
+	github.com/sendgrid/sendgrid-go v3.16.1+incompatible
 )
 
 require (
